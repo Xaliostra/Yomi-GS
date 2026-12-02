@@ -1,0 +1,17 @@
+.idea/
+.vs/
+Assetss/
+Binaries/
+Content/
+DerivedDataCache/
+Docs/
+Intermediate/
+Saved/
+SourceData/
+tmp/
+*.log
+*.txt
+*.md
+*.sln
+*.sln.*
+*.vsconfig
